@@ -1,0 +1,2 @@
+INSERT INTO services (category_id, api_provider_id, api_provider_service_id, status, name, rate, rate_original, min, max, percentage_increase, description, created_at, updated_at) 
+VALUES (1, 1, 101, 1, 'Test Instagram Followers', 15.00, 10.00, 10, 5000, 50.00, 'High quality followers test', NOW(), NOW());
